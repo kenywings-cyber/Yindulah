@@ -1,0 +1,99 @@
+
+body{
+  margin: 0;
+  padding: 20px 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f2027;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+r{
+    color:yellow;
+    
+    
+}
+.container {
+  background: #1c1c1c;
+  padding: 40px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 25px;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+form input[type="password"],
+form input[type="email"],
+form input[type="text"] {
+  background: #eee;
+  color: #111;
+}
+
+button {
+  background: #4CAF50;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #aaa;
+}
+
+.oauth {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.google-btn,
+.apple-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.google-btn {
+  background-color: white;
+  color: #333;
+}
+
+.apple-btn {
+  background-color: black;
+  color: white;
+}
+
+.divider {
+  margin: 20px 0;
+  text-align: center;
+  color: #777;
+}
+
+
+  
